@@ -9,7 +9,9 @@ export const getSignup=(user)=> async(dispatch)=>{
         dispatch(userActions.getSignupDetails(data.user))
     }
     catch(error){
-        dispatch(userActions.getError(error.response.data.message))
+        dispatch(userActions.getError(
+            error.response?.data?.message || "Unable to connect to the server. Please try again."
+        ))
     }
 }
 
@@ -22,7 +24,9 @@ export const getLogin=(user)=>async(dispatch)=>{
         dispatch(userActions.getLoginDetails(data.user))
     }
     catch(error){
-        dispatch(userActions.getError(error.response.data.message))
+        dispatch(userActions.getError(
+            error.response?.data?.message || "Unable to connect to the server. Please try again."
+        ))
     }
     
 }
