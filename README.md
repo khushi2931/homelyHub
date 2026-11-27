@@ -2,6 +2,9 @@
 
 HomelyHub is a full-stack property rental platform where users can discover stays, view property details, create accommodation listings, manage profiles, make bookings, and generate AI-powered travel plans.
 
+## Live Website
+[Visit HomelyHub](https://homelyhubai.netlify.app/)
+
 ![HomelyHub preview](frontend/public/readme/wsa-homelyhub-app-screenshot.jpg)
 
 ## Features
